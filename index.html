@@ -4,29 +4,329 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My DevOps Website..</title>
+
+    <title>CloudNova | DevOps Innovation</title>
+
     <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header>
-        <h1>...Welcome to My DevOps Project!...</h1>
-    </header>
+    <!-- Background effects -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
 
-    <main>
-        <h2> /-/ AWS + Docker + Jenkins  /-/ </h2>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">CLOUD<span>NOVA.</span></div>
 
-        <p>
-            This website is deployed using
-            Jenkins CI/CD and Docker on AWS EC2.
-        </p>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
 
-        <button id="changeButton">Click Me</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="nav-button">Contact Us ↗</a></li>
+        </ul>
+    </nav>
 
-        <p id="message">Website is running successfully!</p>
-    </main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="status">
+                <span class="pulse"></span>
+                INNOVATING THE DIGITAL WORLD
+            </div>
+
+            <h1>
+                Build Faster.<br>
+                Deploy <span class="gradient-text">Smarter.</span><br>
+                Scale Beyond.
+            </h1>
+
+            <p>
+                Transforming ideas into powerful digital experiences
+                using Cloud Computing, DevOps automation and
+                modern technologies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-button">
+                    Explore Projects ↗
+                </a>
+
+                <a href="#about" class="secondary-button">
+                    Discover More
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h2 class="counter" data-target="100">0</h2>
+                    <p>% Automation Goal</p>
+                </div>
+
+                <div>
+                    <h2 class="counter" data-target="24">0</h2>
+                    <p>Hours Monitoring</p>
+                </div>
+
+                <div>
+                    <h2 class="counter" data-target="99">0</h2>
+                    <p>% Reliability Goal</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="main-circle">
+                <div class="circle-inner">
+                    <span>☁</span>
+                    <h2>CLOUD</h2>
+                    <p>INNOVATION</p>
+                </div>
+            </div>
+
+            <div class="floating-card card-one">
+                <span>🐳</span>
+                Docker
+            </div>
+
+            <div class="floating-card card-two">
+                <span>☁</span>
+                AWS Cloud
+            </div>
+
+            <div class="floating-card card-three">
+                <span>⚙</span>
+                Jenkins CI/CD
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+
+        <div class="section-heading">
+            <span class="eyebrow">WHO WE ARE</span>
+            <h2>Technology meets <span class="gradient-text">Innovation.</span></h2>
+            <p>
+                We combine powerful technologies to build,
+                automate and deliver modern applications.
+            </p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <div class="icon">🚀</div>
+                <h3>Fast Deployment</h3>
+                <p>Automate application delivery and reduce manual deployment work.</p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon">🔒</div>
+                <h3>Secure Infrastructure</h3>
+                <p>Build reliable infrastructure with security and scalability in mind.</p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon">🌐</div>
+                <h3>Cloud Solutions</h3>
+                <p>Use cloud technologies to make applications accessible worldwide.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Technology Section -->
+    <section class="section technology" id="technology">
+
+        <div class="section-heading">
+            <span class="eyebrow">OUR TECHNOLOGY STACK</span>
+            <h2>Powered by <span class="gradient-text">Technology.</span></h2>
+            <p>Tools that make modern software delivery possible.</p>
+        </div>
+
+        <div class="tech-grid">
+
+            <div class="tech-card">
+                <div class="tech-icon">☁️</div>
+                <h3>AWS</h3>
+                <p>Cloud Infrastructure</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">🐳</div>
+                <h3>Docker</h3>
+                <p>Containerization</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">♾️</div>
+                <h3>Jenkins</h3>
+                <p>CI/CD Automation</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">🐧</div>
+                <h3>Linux</h3>
+                <p>Operating System</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">🌿</div>
+                <h3>Git</h3>
+                <p>Version Control</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">💻</div>
+                <h3>JavaScript</h3>
+                <p>Web Development</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+
+        <div class="section-heading">
+            <span class="eyebrow">WHAT WE BUILD</span>
+            <h2>Featured <span class="gradient-text">Projects.</span></h2>
+            <p>Explore our technology and automation projects.</p>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-top">☁️</div>
+                <div class="project-content">
+                    <span class="project-label">CLOUD DEPLOYMENT</span>
+                    <h3>AWS Website Deployment</h3>
+                    <p>Deploying websites on AWS EC2 using Docker and Nginx.</p>
+                    <div class="tags">
+                        <span>AWS</span>
+                        <span>Docker</span>
+                        <span>Nginx</span>
+                    </div>
+                    <a href="#contact">Explore Project ↗</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-top">⚙️</div>
+                <div class="project-content">
+                    <span class="project-label">DEVOPS AUTOMATION</span>
+                    <h3>CI/CD Pipeline</h3>
+                    <p>Automating source code checkout, Docker builds and deployments.</p>
+                    <div class="tags">
+                        <span>Jenkins</span>
+                        <span>GitHub</span>
+                        <span>Docker</span>
+                    </div>
+                    <a href="#contact">Explore Project ↗</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-top">🌐</div>
+                <div class="project-content">
+                    <span class="project-label">WEB DEVELOPMENT</span>
+                    <h3>Modern Web Experience</h3>
+                    <p>Creating responsive and interactive websites using frontend technologies.</p>
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#contact">Explore Project ↗</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Terminal Section -->
+    <section class="section terminal-section">
+
+        <div class="terminal">
+            <div class="terminal-header">
+                <div class="terminal-dots">
+                    <span></span><span></span><span></span>
+                </div>
+                <p>cloudnova-terminal</p>
+            </div>
+
+            <div class="terminal-body">
+                <p><span class="green">user@cloudnova</span>:~$ docker ps</p>
+                <p class="terminal-output">CONTAINER ID   IMAGE           STATUS</p>
+                <p class="terminal-output">a82f21         my-website      Up</p>
+
+                <p><span class="green">user@cloudnova</span>:~$ jenkins --version</p>
+                <p class="terminal-output">CI/CD automation ready...</p>
+
+                <p><span class="green">user@cloudnova</span>:~$ <span class="typing">Deploying innovation...</span></p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+
+        <div class="section-heading">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h2>Have an idea? <span class="gradient-text">Let's build it.</span></h2>
+            <p>Let's create something extraordinary together.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <textarea id="message" placeholder="Tell us about your idea..." required></textarea>
+
+            <button type="submit" class="primary-button">
+                Send Message ↗
+            </button>
+
+            <p id="formMessage" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">CLOUD<span>NOVA.</span></div>
+        <p>Building the future, one deployment at a time.</p>
+        <p class="copyright">© 2026 CloudNova. All rights reserved.</p>
+    </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
 
