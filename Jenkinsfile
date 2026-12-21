@@ -24,7 +24,7 @@ pipeline {
                 --name my-website \
                 --restart unless-stopped \
                 -p 8082:80 \
-		My-Website:latest
+		my-website:latest
                 '''
             }
         }
@@ -36,3 +36,5 @@ pipeline {
         }
     }
 }
+
+
