@@ -1,0 +1,38 @@
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Build Docker Image') {
+            steps {
+                sh 'docker build -t my-website:latest .'
+            }
+        }
+
+        stage('Deploy Container') {
+            steps {
+                sh '''
+                docker rm -f my-website || true
+
+                docker run -d \
+                --name my-website \
+                --restart unless-stopped \
+                -p 8082:80 \
+		My-Website:latest
+                '''
+            }
+        }
+
+        stage('Verify Website') {
+            steps {
+                sh 'curl -f http://localhost/'
+            }
+        }
+    }
+}
